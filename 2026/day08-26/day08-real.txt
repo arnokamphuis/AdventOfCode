@@ -1,0 +1,3 @@
+Seed: bvdhtkmq
+Password start: 1351
+Password length: 16
